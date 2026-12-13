@@ -60,11 +60,6 @@ EMBL, published in [*Genome Biology*](https://doi.org/10.1186/s13059-021-02407-x
 | **[LocalLLM Bench](https://github.com/gioalvari/local-llm-bench)** | Reproducible local-inference evaluation across quality, throughput and memory. `Python` |
 | **[target-agent-eval](https://github.com/gioalvari/target-agent-eval)** | Whether data tools help LLM agents in target discovery, with ground truth from a versioned Open Targets release. Work in progress. `Python` |
 
-## Notes
-
-- [Retrieved is not readable: calibrating an agent memory proxy](https://gioalvari.github.io/notes/conformal-memory/)
-- [My benchmark found four bugs in my inference server](https://gioalvari.github.io/notes/prefix-sharing/)
-
 ## Stack
 
 `Python` `C++` `C` `SQL` · LangChain · LlamaIndex · AWS Bedrock · FastAPI ·
